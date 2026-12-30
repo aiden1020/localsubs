@@ -8,6 +8,24 @@ separately with their own versions. Entries are headed "extension" or
 "helper"; a helper update is published only when the helper changes. Versions
 up to 0.7.0 covered both.
 
+## [extension 0.9.0] - 2026-12-30
+
+### Added
+
+- Show LocalSubs dual subtitles on Apple TV. Apple TV's player loads the
+  English captions on its own, so there is nothing to turn on: LocalSubs
+  translates them, shows the Chinese line above the English one, and hides
+  Apple's own captions, whichever subtitle language you picked. Speaker
+  labels and sound descriptions such as "[dramatic music playing]" are left
+  out.
+
+### Changed
+
+- LocalSubs now needs access to tv.apple.com, so Chrome may turn the
+  extension off after the update until you approve the new permission.
+
+Works with helper 0.6.0 and 0.7.0 (helper API 1).
+
 ## [extension 0.8.0] - 2026-11-02
 
 ### Added
@@ -209,6 +227,7 @@ Works with helper 0.6.0 and 0.7.0 (helper API 1). The helper stays at 0.7.0.
   Windows implementation.
 - Setup selects the best available Windows backend with `--backend auto`.
 
+[extension 0.9.0]: https://github.com/aiden1020/localsubs/releases/tag/extension-v0.9.0
 [extension 0.8.0]: https://github.com/aiden1020/localsubs/releases/tag/extension-v0.8.0
 [extension 0.7.2]: https://github.com/aiden1020/localsubs/releases/tag/extension-v0.7.2
 [extension 0.7.1]: https://github.com/aiden1020/localsubs/releases/tag/extension-v0.7.1
