@@ -15,6 +15,8 @@ describe("platform registry", () => {
     expect(findPlatform("www.youtube.com")?.id).toBe("youtube");
     expect(findPlatform("play.max.com")?.id).toBe("max");
     expect(findPlatform("www.hbomax.com")?.id).toBe("max");
+    expect(findPlatform("tv.apple.com")?.id).toBe("appletv");
+    expect(findPlatform("apple.com")).toBeNull();
     expect(findPlatform("example.com")).toBeNull();
     expect(findPlatform("notmax.com")).toBeNull();
     expect(hostMatchesDomain("max.com", "max.com")).toBe(true);

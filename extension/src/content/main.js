@@ -61,6 +61,7 @@ import { shouldApplyTranslationResult } from "./translation-request.js";
   const playerPanel = new PlayerPanel({
     getSettings: () => settings,
     getHost: () => overlayRenderer.getHost(),
+    inset: platform.panelInset,
     storage: { set: (values) => chrome.storage.sync.set(values) },
     sendMessage: (message) => chrome.runtime.sendMessage(message)
   });

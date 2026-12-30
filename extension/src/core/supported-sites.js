@@ -14,5 +14,11 @@ export const SUPPORTED_SITES = Object.freeze([
     name: "HBO Max",
     homeUrl: "https://www.hbomax.com/",
     domains: Object.freeze(["max.com", "hbomax.com"])
+  }),
+  Object.freeze({
+    id: "appletv",
+    name: "Apple TV",
+    homeUrl: "https://tv.apple.com/",
+    domains: Object.freeze(["tv.apple.com"])
   })
 ]);
