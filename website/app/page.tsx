@@ -149,7 +149,7 @@ export default function Home() {
           </li>
           <li className="stepWithVideo">
             <span>03</span>
-            <div><h3>打開影片</h3><p>{`在 ${supportedSitesText} 開英文字幕，按下播放，中文就會出現在英文上面。`}</p></div>
+            <div><h3>打開影片</h3><p>{`在 ${supportedSitesText} 播放有英文字幕的影片，中文就會出現在英文上面。HBO Max 請先在播放器打開英文字幕。`}</p></div>
             <DemoVideo />
           </li>
         </ol>
@@ -292,7 +292,7 @@ export default function Home() {
         <div className="faqList">
           <details>
             <summary>串流平台不是只能開一種字幕嗎？<b>＋</b></summary>
-            <p>對，大多一次只能選一種。裝了 LocalSubs 之後開英文字幕，中文會自動加在英文上面。</p>
+            <p>對，大多一次只能選一種。裝了 LocalSubs 之後，播放有英文字幕的影片，中文會自動加在英文上面。</p>
           </details>
           <details>
             <summary>真的免費嗎？<b>＋</b></summary>
