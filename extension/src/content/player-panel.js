@@ -78,7 +78,10 @@ output { width: 38px; text-align: right; color: rgba(255,255,255,.6); font-varia
 const ICON = `<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="1.5" y="3.5" width="17" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><rect x="5" y="9" width="10" height="1.8" rx=".9" fill="currentColor"/><rect x="6.5" y="12" width="7" height="1.8" rx=".9" fill="#d9ff66"/></svg>`;
 
 export class PlayerPanel {
-  constructor({ getSettings, getHost, storage, sendMessage, document: doc = document, window: win = window }) {
+  // inset is how far the button sits from the host's top and right edges, in
+  // pixels; a platform whose own controls fill the corner moves it.
+  constructor({ getSettings, getHost, storage, sendMessage, inset = null, document: doc = document, window: win = window }) {
+    this.inset = { top: inset?.top ?? 16, right: inset?.right ?? 16 };
     this.getSettings = getSettings;
     this.getHost = getHost;
     this.storage = storage;
@@ -120,8 +123,8 @@ export class PlayerPanel {
     this.root.id = ROOT_ID;
     Object.assign(this.root.style, {
       position: "absolute",
-      top: "16px",
-      right: "16px",
+      top: `${this.inset.top}px`,
+      right: `${this.inset.right}px`,
       zIndex: "2147483647"
     });
     this.shadow = this.root.attachShadow({ mode: "closed" });

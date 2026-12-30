@@ -5,7 +5,7 @@ export const siteUrl = "https://localsubs.aidenw.me";
 // stop trusting it if it changes without the page changing.
 // scripts/check-website-lastmod.mjs fails when a branch changes the page
 // without changing this date.
-export const siteUpdated = "2026-11-02";
+export const siteUpdated = "2026-12-30";
 
 // The store redirects the bare id to the listing, so the link survives a
 // rename of the extension.
@@ -14,7 +14,7 @@ export const storeUrl = "https://chromewebstore.google.com/detail/dpacileladlkfg
 // The streaming sites the extension supports, in the order its settings page
 // lists them (extension/src/core/supported-sites.js).
 // scripts/check-supported-sites.mjs checks that the two lists agree.
-export const supportedSites = ["YouTube", "HBO Max"];
+export const supportedSites = ["YouTube", "HBO Max", "Apple TV"];
 export const supportedSitesText = supportedSites.join("、");
 
 export const siteTitle =

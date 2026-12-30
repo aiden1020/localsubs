@@ -36,6 +36,15 @@ describe("PlayerPanel", () => {
     Object.defineProperty(document, "fullscreenElement", { configurable: true, value: null });
   });
 
+  it("sits 16px from the corner unless the platform moves it", () => {
+    expect([panel.root.style.top, panel.root.style.right]).toEqual(["16px", "16px"]);
+    const moved = new PlayerPanel({
+      getSettings: () => settings, getHost: () => player, storage, sendMessage, inset: { top: 76 }
+    });
+    moved.ensure();
+    expect([moved.root.style.top, moved.root.style.right]).toEqual(["76px", "16px"]);
+  });
+
   it("mounts inside the player and shows the button only after pointer activity", () => {
     expect(panel.root.parentElement).toBe(player);
     expect($(".wrap").classList.contains("visible")).toBe(false);

@@ -1,4 +1,5 @@
 import { SUPPORTED_SITES } from "../core/supported-sites.js";
+import { createAppleTvPlatform } from "./appletv-platform.js";
 import { createMaxPlatform } from "./max-platform.js";
 import { createYouTubePlatform } from "./youtube-platform.js";
 
@@ -8,7 +9,8 @@ import { createYouTubePlatform } from "./youtube-platform.js";
 // and a content_scripts entry). Tests check that these lists agree.
 const ADAPTERS = Object.freeze({
   youtube: createYouTubePlatform,
-  max: createMaxPlatform
+  max: createMaxPlatform,
+  appletv: createAppleTvPlatform
 });
 
 export const PLATFORMS = Object.freeze(SUPPORTED_SITES.map((site) => Object.freeze({

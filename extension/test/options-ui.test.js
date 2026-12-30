@@ -540,13 +540,15 @@ it("offers one button per supported site, in the chosen language", async () => {
   await mountOptions({ sendMessage });
   const buttons = () => Array.from(document.querySelectorAll("#supported-sites button"));
   await vi.waitFor(() => {
-    expect(buttons().map((button) => button.textContent)).toEqual(["開啟 YouTube", "開啟 HBO Max"]);
+    expect(buttons().map((button) => button.textContent)).toEqual(["開啟 YouTube", "開啟 HBO Max", "開啟 Apple TV"]);
   });
   buttons()[1].click();
   expect(window.open).toHaveBeenCalledWith("https://www.hbomax.com/", "_blank", "noopener");
+  buttons()[2].click();
+  expect(window.open).toHaveBeenCalledWith("https://tv.apple.com/", "_blank", "noopener");
 
   document.getElementById("language-en").click();
   await vi.waitFor(() => {
-    expect(buttons().map((button) => button.textContent)).toEqual(["Open YouTube", "Open HBO Max"]);
+    expect(buttons().map((button) => button.textContent)).toEqual(["Open YouTube", "Open HBO Max", "Open Apple TV"]);
   });
 });

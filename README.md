@@ -38,11 +38,13 @@ https://github.com/user-attachments/assets/5bf883fb-ed50-43f2-a052-47e8f2c9c415
 | --- | --- |
 | YouTube | Videos and Shorts with English captions, including auto-generated ones |
 | HBO Max | English subtitles |
+| Apple TV | English captions, loaded by the player on its own |
 
 Play a video with English captions and the Chinese line appears above the
 English one. On YouTube, LocalSubs turns the captions on for you; on HBO Max,
-turn English subtitles on in the player. See [Adding a site](#adding-a-site)
-to support another platform.
+turn English subtitles on in the player; on Apple TV, the player loads the
+English captions itself, whichever subtitle language you pick. See
+[Adding a site](#adding-a-site) to support another platform.
 
 ## Requirements
 
